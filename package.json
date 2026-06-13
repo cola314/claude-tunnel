@@ -1,0 +1,19 @@
+{
+  "name": "claude-tunnel",
+  "version": "0.1.0",
+  "description": "Chat with a live, running Claude Code session over the web — a stateful alternative to spawning claude -p per request. File backchannel in, SSE out.",
+  "license": "MIT",
+  "author": "cola314",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cola314/claude-tunnel.git"
+  },
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "mock": "node responder-mock.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
